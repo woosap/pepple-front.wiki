@@ -1,0 +1,6 @@
+- 피그마 : https://www.figma.com/file/DrPt53xsMUuZc4CknGdcyh/Pepple?node-id=23%3A3
+- 제플린 : https://zpl.io/VQN8Jy9
+- 프론트엔드 임시 배포 링크 : https://woosap.github.io/pepple-front/
+- API 문서 : http://52.79.202.229:8080/swagger-ui.html#/
+- 서버 : http://52.79.202.229:8080
+- 노션 페이지 (Read Only Ver. ) : https://steep-woolen-661.notion.site/Project-Pepple-7fcbf17c56e4455fac90c6999815c08c 
