@@ -35,13 +35,13 @@ API 문서 : http://3.36.118.216:8080/swagger-ui.html
     - 최초 로그인인 경우 위 경로로 리다이렉트
     - 쿼리로 유저 ID, 프로필 사진 경로 제공 (디코딩 필요)
 
-  - **닉네임 입력** 시 `GET host:8080/api/nickname?nickname={value}` 로 **중복 여부** 먼저 검증 ! (중복 여부 검증 후에 form 전송할 수 있게 하기) 
+  - **닉네임 입력** 시 `GET host:8080/nickname?nickname={value}` 로 **중복 여부** 먼저 검증 ! (중복 여부 검증 후에 form 전송할 수 있게 하기) 
 
   - 닉네임 입력은 **required** !
 
   - 닉네임 외의 폼 정보 입력 후 (optional) **가입하기** 버튼 클릭
 
-    : `POST host:8080/api/user`, 데이터 형식은 swagger 참조
+    : `POST host:8080/user`, 데이터 형식은 swagger 참조
 
   - 가입 완료 시 `http://localhost:3000/redirect?token={value}` 로 리다이렉트 & 토큰 발급
 
@@ -49,7 +49,7 @@ API 문서 : http://3.36.118.216:8080/swagger-ui.html
 
 #### 3) 인증
 
-- 로그인 유지 (한 번 로그인한 유저는 일정 시간/조건 동안 로그인 상태가 유지되도록) (?)
+- 로그인 유지 (한 번 로그인한 유저는 **한 달** 동안 로그인 상태가 유지되도록)
 
 - Room API 요청 시 로그인/회원가입 시 발급 받은 토큰을 다음과 같이 전송해야 함. 
 
@@ -72,11 +72,11 @@ API 문서 : http://3.36.118.216:8080/swagger-ui.html
 `POST /room/create`
 
 ```
-Room {
+{
 	title: "String",
 	sub_title: "String",
-	capacity: "String",
-	category: "Array" 
+	capacity: Integer,
+	category: "Array(string)" 
 	//PLAN DESIGN STUDY DEVELOP 
 	//category 다중 선택 OK, 중복 X)
 }
