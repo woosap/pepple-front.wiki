@@ -17,15 +17,16 @@
 
 10/18월
 
-- 음성 송출 표시 기능 : 
+- 음성 송출 표시 기능 :   
 꼭 필요한 기능  
-remote user publish / unpublish 할 때 user 객체 받아서  
+~~remote user publish / unpublish 할 때 user 객체 받아서  
 { uid: remoteTrack } 형태로 저장하기  
 RoomMemberListView에서 uid값으로 접근해서 remoteTrack의 음성 송출 상태 알아내기 & 컴포넌트에 표시하기  
 agora remoteAudioTrack api 자세한 파악 필요  
-
 mute -> user unpublished event 발생  
-unmute -> user published event 발생
+unmute -> user published event 발생~~
+swr 최고..
+**=> 완료 (말하는 중인 유저 표시는 아직 X)**
 
 - 무한스크롤 : SWRInfinite 사용  
 어제 구현해봤는데 같은 방이 계속 불러와지는 에러 발생 
